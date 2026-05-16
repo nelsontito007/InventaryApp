@@ -1,0 +1,17 @@
+#Compile
+bin/
+obj/
+
+#IDE
+.vs/
+.vscode/
+*.user
+
+#file temp
+
+*.log
+*.temp
+
+#System Files
+.DS_Store
+Thumbs.db
